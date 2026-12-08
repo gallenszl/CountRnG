@@ -1,0 +1,52 @@
+# CountRnG, the model of Tab. 1 of the paper (256x256 protocol): inference and evaluation.
+#
+# Every entry can be overridden on the command line as key=value, e.g.
+#   inference.weights=/path/to/countrng_256.safetensors training.val_dataset_cfgs.root_dir=/path/to/gso_render_rv
+# The section name "training" is kept from the training code; at inference only the entries below are read.
+
+model:
+  class_name: model.vggt.models.RnG.VGGT4LVSM
+
+  image_tokenizer:
+    image_size: 448          # the network runs at 448x448 internally (32x32 patches of 14 pixels)
+    patch_size: 14
+
+  rae_decoder:
+    config_path: configs/rae_decoder/ViTXL   # architecture of the frozen RAE decoder; its weights are in the weights file
+    latent_dim: 768
+    decoder_patch_size: 16
+
+unposed: true                # the input views come without camera poses
+
+training:
+  use_amp: true              # the backbone runs under bf16 autocast, the heads in fp32
+  amp_dtype: bf16
+  use_bf16: false            # the weights themselves stay fp32
+  use_tf32: true
+  # 256x256 protocol: every input view is downsampled from 512 to 256 and resized back to 448 before it enters the
+  # network (RGB: Lanczos down, bicubic up; depth and alpha: nearest), exactly as during training.
+  lowres_px: 256
+  num_threads: 8
+  num_workers: 8
+  prefetch_factor: 4
+
+  val_dataset_name: data.dataset_gso_ours.GSODataset_ours
+  val_dataset_cfgs:
+    root_dir: data/gso_render_rv       # GSO renderings (25 views per object); set this on the command line
+    split_file: data/gso.txt           # the 1,030 objects
+    training:
+      num_input_views: 4
+      num_target_views: 10
+
+inference:
+  weights: null                        # the released weights file; set this on the command line
+  # View table {object: {"context": [...], "target": [...]}}. The default is the evaluation split of RnG:
+  # 4 input and 10 target views per object.
+  view_idx_file_path: data/eval_views/gso_4in_10tgt.json
+  # Metrics are computed at 256x256: the 448 prediction is downsampled (bilinear, antialiased) and compared with the
+  # ground truth downsampled once from 512 to 256.
+  eval_resolution: 256
+  compute_metrics: true
+  # cuDNN auto-tuning picks convolution algorithms by timing them, which makes two runs of the same command differ
+  # slightly. It is off, so that the evaluation gives the same numbers in every run.
+  cudnn_benchmark: false

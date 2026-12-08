@@ -1,0 +1,15 @@
+{
+ "note": "The four GSO sample objects of the README (the CountRnG column of the paper's 3D reconstruction comparison figure). Input views: the 4 input views of the paper's evaluation (first 4 entries of the object's line in gso_pairs.txt). All 25 views are queried; points are selected and fused at 256 with the display frame taken from the ground truth; Poisson mesh of depth 9; each object is rendered from two directions (unit vectors in the display frame, y up). cloud_flags: the point-selection recipe of the figure, made before the protected input views, the rules nd05 and v2 and the colours from the input images became the defaults of build_cloud.py.",
+ "num_input_views": 4,
+ "route": "256",
+ "frame": "gt",
+ "cloud_flags": "--no-protect-inputs --merge-sparse 0 --seen-through 0 --photo-colour render",
+ "poisson_depth": 9,
+ "render": {"lens": 70, "res": 1000, "spp": 64, "emit": 0.35},
+ "objects": [
+  {"name": "CREATIVE_BLOCKS_35_MM", "view_dirs": [[0.612372, 0.5, 0.612372], [-0.353553, 0.866025, -0.353553]]},
+  {"name": "Kotobuki_Saucer_Dragon_Fly", "view_dirs": [[0.0, 0.996195, 0.087156], [0.0, -0.707107, 0.707107]]},
+  {"name": "Granimals_20_Wooden_ABC_Blocks_Wagon_85VdSftGsLi", "view_dirs": [[-0.881393, 0.469472, 0.052364], [-0.111619, 0.766044, 0.633022]]},
+  {"name": "Santa_Cruz_Mens", "view_dirs": [[0.167698, 0.819152, -0.548514], [-0.167698, 0.819152, 0.548514]]}
+ ]
+}

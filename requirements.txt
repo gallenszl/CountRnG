@@ -1,0 +1,20 @@
+# Packages for inference, evaluation and the 3D reconstruction tools (steps before meshing).
+# The versions are the ones the numbers in the README were obtained with (Python 3.10, CUDA 12.8).
+# FlashAttention-3 is optional and is built separately: see docs/INSTALL.md.
+--index-url https://download.pytorch.org/whl/cu128
+--extra-index-url https://pypi.org/simple
+torch==2.7.0+cu128
+torchvision==0.22.0+cu128
+numpy==1.26.4
+Pillow==10.0.1
+scipy==1.15.3
+scikit-image==0.23.2
+opencv-python-headless==4.7.0.72
+einops==0.8.2
+easydict==1.13
+omegaconf==2.1.1
+PyYAML==6.0.3
+transformers==4.48.0
+safetensors==0.7.0
+lpips==0.1.4
+viser==0.2.23

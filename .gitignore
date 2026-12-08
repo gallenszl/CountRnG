@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pt
+*.tar
+metric_checkpoint/
+metric_checkpoint
+outputs/
+*.safetensors
