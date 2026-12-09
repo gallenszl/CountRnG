@@ -41,7 +41,7 @@ objects.
 
 Each checkpoint is a single 6.3 GB file and is all the model needs at inference.
 
-## Quick Start
+## Quick Start for In-the-Wild Data
 
 First, clone this repository and install the dependencies
 ([docs/INSTALL.md](docs/INSTALL.md) has the details):
@@ -55,8 +55,8 @@ pip install -r requirements.txt
 ```
 
 Now, take four photos of an object from different sides with your phone, with the object in the centre of every photo
-(each photo is cut to its centred square), put them in a folder named after the object (here `my_object`), and run the
-model fine-tuned on real captures:
+(each photo is cut to its centred square), put them in a folder named after the object (here `my_object`), and run
+`CountRnG-256-real`, our model for in-the-wild real data:
 
 ```bash
 WEIGHTS=path/to/countrng_256_real.safetensors PHOTOS=path/to/my_object OUT=outputs/my_object \
