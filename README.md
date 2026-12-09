@@ -14,7 +14,7 @@
 <p>
   <a href="#"><img src="https://img.shields.io/badge/Project_Page-green" alt="Project Page"></a>
   <a href="#"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b" alt="Paper"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Model-CountRnG--256-blue" alt="Model"></a>
+  <a href="https://huggingface.co/gallenszl/CountRnG"><img src="https://img.shields.io/badge/Model-CountRnG--256-blue" alt="Model"></a>
 </p>
 
 <img src="assets/teaser.jpg" width="100%" alt="CountRnG: unposed input images, novel views with depth, 3D reconstruction, and comparison with other methods">
@@ -36,10 +36,11 @@ objects.
 
 | Model | Resolution | Checkpoint | Date | Note |
 | :--- | :---: | :---: | :---: | :--- |
-| `CountRnG-256` | 256 | `countrng_256.safetensors` | <sub>Dec 2026</sub> | <sub>Reproduces the reported GSO metrics.</sub> |
-| `CountRnG-256-real` | 256 | `countrng_256_real.safetensors` | <sub>Dec 2026</sub> | <sub>For in-the-wild real data.</sub> |
+| `CountRnG-256` | 256 | [`countrng_256.safetensors`](https://huggingface.co/gallenszl/CountRnG/resolve/main/countrng_256.safetensors) | <sub>Dec 2026</sub> | <sub>Reproduces the reported GSO metrics.</sub> |
+| `CountRnG-256-real` | 256 | [`countrng_256_real.safetensors`](https://huggingface.co/gallenszl/CountRnG/resolve/main/countrng_256_real.safetensors) | <sub>Dec 2026</sub> | <sub>For in-the-wild real data.</sub> |
 
-Each checkpoint is a single 6.3 GB file and is all the model needs at inference.
+Both checkpoints are on [Hugging Face](https://huggingface.co/gallenszl/CountRnG). Each is a single 6.3 GB file and is all
+the model needs at inference.
 
 ## Quick Start for In-the-Wild Data
 
