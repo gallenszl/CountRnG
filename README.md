@@ -12,7 +12,7 @@
 <p>Imperial College London</p>
 
 <p>
-  <a href="#"><img src="https://img.shields.io/badge/Project_Page-green" alt="Project Page"></a>
+  <a href="https://countrng.github.io/"><img src="https://img.shields.io/badge/Project_Page-green" alt="Project Page"></a>
   <a href="#"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b" alt="Paper"></a>
   <a href="https://huggingface.co/gallenszl/CountRnG"><img src="https://img.shields.io/badge/Model-CountRnG--256-blue" alt="Model"></a>
 </p>
