@@ -126,13 +126,7 @@ fourth argument:
 bash scripts/eval_gso.sh path/to/countrng_256.safetensors path/to/gso_render_rv outputs/eval_gso 8
 ```
 
-**Quantitative comparison on GSO at 256&times;256** (Tab. 1 of the paper). &mdash; means that the model is not capable
-of delivering that result.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/table1_dark.png">
-  <img src="assets/table1.png" width="100%" alt="Tab. 1 of the paper: quantitative comparison on GSO at 256x256">
-</picture>
+<img src="assets/table1.png" width="100%" alt="Table 1. Quantitative comparison of reconstruction and generation on GSO at 256×256. A dash means the model cannot deliver that result.">
 
 ### Visualization
 
