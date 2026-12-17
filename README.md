@@ -32,6 +32,11 @@ objects.
 
 - [Dec 2026] We have released the two models, the inference code and the visualization code.
 
+### To Do
+
+- [ ] Release all training logs and fitting code for the **Equivalent-Sample Law**.
+- [ ] Release the training code for **CountRnG**.
+
 ## Pretrained models
 
 | Model | Resolution | Checkpoint | Date | Note |
