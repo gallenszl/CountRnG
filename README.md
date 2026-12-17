@@ -9,11 +9,11 @@
   <a href="https://scholar.google.com/citations?user=Z_UoQFsAAAAJ"><b>Jiankang Deng</b></a>
 </p>
 
-<p>Imperial College London</p>
+<p>MVP Lab &amp; Imperial College London</p>
 
 <p>
   <a href="https://countrng.github.io/"><img src="https://img.shields.io/badge/Project_Page-green" alt="Project Page"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b" alt="Paper"></a>
+  <a href="https://arxiv.org/abs/2612.24299"><img src="https://img.shields.io/badge/arXiv-2612.24299-b31b1b" alt="arXiv"></a>
   <a href="https://huggingface.co/gallenszl/CountRnG"><img src="https://img.shields.io/badge/Model-CountRnG--256-blue" alt="Model"></a>
 </p>
 
@@ -30,6 +30,7 @@ objects.
 
 ## Updates
 
+- [Dec 2026] The paper is available on [arXiv](https://arxiv.org/abs/2612.24299).
 - [Dec 2026] We have released the two models, the inference code and the visualization code.
 
 ### To Do
@@ -166,6 +167,10 @@ The results are in `outputs/recon3d/obj/BIRD_RATTLE/`: `cloud.ply` (the point cl
       title={CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction},
       author={Zhelun Shen and Junpeng Jing and Shangchen Zhou and Jiankang Deng},
       year={2026},
+      eprint={2612.24299},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.24299},
 }
 ```
 
